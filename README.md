@@ -107,9 +107,9 @@ Uygulama geliştirmeden mağaza yayınına uzanan süreçlerde çalışıyorum. 
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/experience-light.svg" />
-    <img src="assets/experience-dark.svg" alt="Deneyim Zaman Çizelgesi — Bordo.io, VBT Yazılım, Turkcell" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/experience-light.png" />
+    <img src="assets/experience-dark.png" alt="Deneyim Zaman Çizelgesi — Bordo.io, VBT Yazılım, Turkcell" width="100%" />
   </picture>
 </p>
 
