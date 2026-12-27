@@ -1,7 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 102 36" width="102" height="36" role="img" aria-label="E-posta">
-  <rect x="0.5" y="0.5" width="101" height="35" rx="18" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1" />
-  <g transform="translate(14, 10) scale(0.667)" fill="#D93025">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 122 50" width="122" height="50" role="img" aria-label="E-posta">
+  <rect x="0.5" y="0.5" width="121" height="49" rx="14" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1" />
+  <rect x="9" y="9" width="32" height="32" rx="10" fill="#FCE8E6" />
+  <g transform="translate(17, 17) scale(0.667)" fill="#C5221F">
     <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
   </g>
-  <text x="38" y="22.5" fill="#3C4043" font-family="'Google Sans', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="0.15">E-posta</text>
+  <text x="50" y="23" fill="#202124" font-family="'Google Sans', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">E-posta</text>
+  <text x="50" y="38" fill="#5F6368" font-family="'Google Sans', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">İletişim</text>
 </svg>

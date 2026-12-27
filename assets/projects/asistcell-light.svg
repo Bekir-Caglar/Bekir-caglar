@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 118" width="880" height="118" role="img" aria-label="AsistCell">
+  <rect x="0.5" y="0.5" width="879" height="117" rx="18" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1" />
+
+  <!-- Material 3 Tonal Icon Container -->
+  <rect x="20" y="20" width="48" height="48" rx="14" fill="#E8F0FE" />
+  <g transform="translate(32, 32)" fill="#1A73E8">
+    <path d="M12 2a9 9 0 0 0-9 9v7c0 1.66 1.34 3 3 3h3v-8H5v-2c0-3.87 3.13-7 7-7s7 3.13 7 7v2h-4v8h3c1.66 0 3-1.34 3-3v-7a9 9 0 0 0-9-9z"/>
+  </g>
+
+  <!-- Title + Tonal Badge -->
+  <text x="84" y="39" fill="#202124" font-family="'Google Sans', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="-0.2">AsistCell</text>
+  <rect x="168" y="22" width="152" height="22" rx="11" fill="#E8F0FE" />
+  <text x="244.0" y="36.5" text-anchor="middle" fill="#1967D2" font-family="'Google Sans', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600">Turkcell CodeNight 2026</text>
+
+  <!-- Description -->
+  <text x="84" y="63" fill="#5F6368" font-family="'Google Sans', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Yapay zekâ destekli müşteri hizmetleri platformu — talep sınıflandırma, duygu analizi ve temsilci eşleştirme.</text>
+
+  <!-- Tech Chips -->
+  <rect x="84" y="78" width="62" height="24" rx="7" fill="#F1F3F4" />
+  <text x="115.0" y="94" text-anchor="middle" fill="#3C4043" font-family="'Google Sans', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">FastAPI</text>
+  <rect x="154" y="78" width="58" height="24" rx="7" fill="#F1F3F4" />
+  <text x="183.0" y="94" text-anchor="middle" fill="#3C4043" font-family="'Google Sans', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">NestJS</text>
+  <rect x="220" y="78" width="52" height="24" rx="7" fill="#F1F3F4" />
+  <text x="246.0" y="94" text-anchor="middle" fill="#3C4043" font-family="'Google Sans', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">React</text>
+  <rect x="280" y="78" width="58" height="24" rx="7" fill="#F1F3F4" />
+  <text x="309.0" y="94" text-anchor="middle" fill="#3C4043" font-family="'Google Sans', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Docker</text>
+  <rect x="346" y="78" width="92" height="24" rx="7" fill="#F1F3F4" />
+  <text x="392.0" y="94" text-anchor="middle" fill="#3C4043" font-family="'Google Sans', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Microservices</text>
+
+  <!-- Top-right Material open-in-new indicator -->
+  <circle cx="844" cy="36" r="16" fill="#F1F3F4" />
+  <g transform="translate(837, 29) scale(0.583)" fill="#5F6368">
+    <path d="M9 5v2h6.59L4 18.59 5.41 20 17 8.41V15h2V5H9z"/>
+  </g>
+</svg>

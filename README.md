@@ -11,35 +11,35 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/buttons/cv-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/buttons/cv-light.svg" />
-      <img src="assets/buttons/cv-dark.svg" alt="CV'mi görüntüle" height="36" />
+      <img src="assets/buttons/cv-dark.svg" alt="CV'mi görüntüle" height="50" />
     </picture>
   </a>&nbsp;
   <a href="mailto:bekircofficial@gmail.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/buttons/email-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/buttons/email-light.svg" />
-      <img src="assets/buttons/email-dark.svg" alt="E-posta" height="36" />
+      <img src="assets/buttons/email-dark.svg" alt="E-posta" height="50" />
     </picture>
   </a>&nbsp;
   <a href="https://www.linkedin.com/in/bekir-%C3%A7a%C4%9Flar-2a643b280/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/buttons/linkedin-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/buttons/linkedin-light.svg" />
-      <img src="assets/buttons/linkedin-dark.svg" alt="LinkedIn" height="36" />
+      <img src="assets/buttons/linkedin-dark.svg" alt="LinkedIn" height="50" />
     </picture>
   </a>&nbsp;
   <a href="https://medium.com/@bekircofficial">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/buttons/medium-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/buttons/medium-light.svg" />
-      <img src="assets/buttons/medium-dark.svg" alt="Medium" height="36" />
+      <img src="assets/buttons/medium-dark.svg" alt="Medium" height="50" />
     </picture>
   </a>&nbsp;
   <a href="https://www.hackerrank.com/profile/bekircofficial">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/buttons/hackerrank-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/buttons/hackerrank-light.svg" />
-      <img src="assets/buttons/hackerrank-dark.svg" alt="HackerRank" height="36" />
+      <img src="assets/buttons/hackerrank-dark.svg" alt="HackerRank" height="50" />
     </picture>
   </a>
 </p>
@@ -52,11 +52,31 @@ Uygulama geliştirmeden mağaza yayınına uzanan süreçlerde çalışıyorum. 
 
 ## Seçili projeler
 
-| Proje | Odak |
-| :--- | :--- |
-| **[AsistCell](https://github.com/Bekir-Caglar/asistcell)** | Turkcell CodeNight 2026 için geliştirilen yapay zekâ destekli müşteri hizmetleri platformu. Talep sınıflandırma, duygu analizi ve temsilci eşleştirme; FastAPI, NestJS, React ve Docker ile mikroservis mimarisi. |
-| **[BluChat KMP](https://github.com/Bekir-Caglar/BluChatKmp)** | Android ve iOS hedefleyen Kotlin Multiplatform projesi; ortak kod ve Compose Multiplatform çalışmaları. |
-| **[Yazar-Eser Testleri](https://github.com/Bekir-Caglar/Yazar-Eser)** | YKS hazırlığı için testler, eser özetleri ve ilerleme takibi. Kotlin, MVVM ve Firebase. [Google Play ↗](https://play.google.com/store/apps/details?id=com.bekircaglar.yksmaster) |
+<a href="https://github.com/Bekir-Caglar/asistcell">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/projects/asistcell-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/projects/asistcell-light.svg" />
+    <img src="assets/projects/asistcell-dark.svg" alt="AsistCell — Yapay zekâ destekli müşteri hizmetleri platformu" width="100%" />
+  </picture>
+</a>
+
+<a href="https://github.com/Bekir-Caglar/BluChatKmp">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/projects/bluchat-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/projects/bluchat-light.svg" />
+    <img src="assets/projects/bluchat-dark.svg" alt="BluChat KMP — Kotlin Multiplatform projesi" width="100%" />
+  </picture>
+</a>
+
+<a href="https://github.com/Bekir-Caglar/Yazar-Eser">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/projects/yazar-eser-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/projects/yazar-eser-light.svg" />
+    <img src="assets/projects/yazar-eser-dark.svg" alt="Yazar-Eser Testleri — YKS hazırlık Android uygulaması" width="100%" />
+  </picture>
+</a>
+
+<sub>Yazar-Eser Testleri mağaza sayfası: <a href="https://play.google.com/store/apps/details?id=com.bekircaglar.yksmaster">Google Play ↗</a></sub>
 
 ## Deneyim
 

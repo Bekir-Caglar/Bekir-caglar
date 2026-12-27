@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 118" width="880" height="118" role="img" aria-label="BluChat KMP">
+  <rect x="0.5" y="0.5" width="879" height="117" rx="18" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1" />
+
+  <!-- Material 3 Tonal Icon Container -->
+  <rect x="20" y="20" width="48" height="48" rx="14" fill="#E8F0FE" />
+  <g transform="translate(32, 32)" fill="#1A73E8">
+    <path d="M4 6h18V4H4c-1.1 0-2 .9-2 2v11H0v3h14v-3H4V6zm19 2h-6c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h6c.55 0 1-.45 1-1V9c0-.55-.45-1-1-1zm-1 9h-4v-7h4v7z"/>
+  </g>
+
+  <!-- Title + Tonal Badge -->
+  <text x="84" y="39" fill="#202124" font-family="'Google Sans', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="-0.2">BluChat KMP</text>
+  <rect x="208" y="22" width="92" height="22" rx="11" fill="#E8F0FE" />
+  <text x="254.0" y="36.5" text-anchor="middle" fill="#1967D2" font-family="'Google Sans', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600">Android · iOS</text>
+
+  <!-- Description -->
+  <text x="84" y="63" fill="#5F6368" font-family="'Google Sans', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Android ve iOS hedefleyen Kotlin Multiplatform projesi — ortak iş mantığı ve Compose Multiplatform mimarisi.</text>
+
+  <!-- Tech Chips -->
+  <rect x="84" y="78" width="52" height="24" rx="7" fill="#F1F3F4" />
+  <text x="110.0" y="94" text-anchor="middle" fill="#3C4043" font-family="'Google Sans', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Kotlin</text>
+  <rect x="144" y="78" width="128" height="24" rx="7" fill="#F1F3F4" />
+  <text x="208.0" y="94" text-anchor="middle" fill="#3C4043" font-family="'Google Sans', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Kotlin Multiplatform</text>
+  <rect x="280" y="78" width="142" height="24" rx="7" fill="#F1F3F4" />
+  <text x="351.0" y="94" text-anchor="middle" fill="#3C4043" font-family="'Google Sans', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Compose Multiplatform</text>
+
+  <!-- Top-right Material open-in-new indicator -->
+  <circle cx="844" cy="36" r="16" fill="#F1F3F4" />
+  <g transform="translate(837, 29) scale(0.583)" fill="#5F6368">
+    <path d="M9 5v2h6.59L4 18.59 5.41 20 17 8.41V15h2V5H9z"/>
+  </g>
+</svg>
