@@ -48,33 +48,43 @@
 
 Karadeniz Teknik Üniversitesi Bilgisayar Bilimleri 4. sınıf öğrencisiyim. **Android, Kotlin ve Jetpack Compose** ile mobil uygulamalar geliştiriyorum. Kotlin Multiplatform ile Android ve iOS arasında ortak iş mantığı ve veri katmanları kuruyor, mobil uygulamaları backend servisleriyle bir araya getiriyorum.
 
-Uygulama geliştirmeden mağaza yayınına uzanan süreçlerde çalışıyorum. Geliştirdiğim **Yazar-Eser Testleri**, 15.000+ indirmeye ulaştı.
+Uygulama geliştirmeden mağaza yayınına uzanan süreçlerde çalışıyorum. Geliştirdiğim **Yazar-Eser Testleri**, 20.000+ indirmeye ulaştı.
 
 ## Seçili projeler
 
-<a href="https://github.com/Bekir-Caglar/asistcell">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/projects/asistcell-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/projects/asistcell-light.svg" />
-    <img src="assets/projects/asistcell-dark.svg" alt="AsistCell — Yapay zekâ destekli müşteri hizmetleri platformu" width="100%" />
-  </picture>
-</a>
-
-<a href="https://github.com/Bekir-Caglar/BluChatKmp">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/projects/bluchat-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/projects/bluchat-light.svg" />
-    <img src="assets/projects/bluchat-dark.svg" alt="BluChat KMP — Kotlin Multiplatform projesi" width="100%" />
-  </picture>
-</a>
-
-<a href="https://github.com/Bekir-Caglar/Yazar-Eser">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/projects/yazar-eser-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/projects/yazar-eser-light.svg" />
-    <img src="assets/projects/yazar-eser-dark.svg" alt="Yazar-Eser Testleri — YKS hazırlık Android uygulaması" width="100%" />
-  </picture>
-</a>
+<table>
+  <tr>
+    <td rowspan="2" width="45%" valign="top">
+      <a href="https://github.com/Bekir-Caglar/Yazar-Eser">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/projects/yazar-eser-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/projects/yazar-eser-light.svg" />
+          <img src="assets/projects/yazar-eser-dark.svg" alt="Yazar-Eser Testleri — 20.000+ İndirme, Android ve iOS" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="55%" valign="top">
+      <a href="https://github.com/Bekir-Caglar/asistcell">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/projects/asistcell-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/projects/asistcell-light.svg" />
+          <img src="assets/projects/asistcell-dark.svg" alt="AsistCell — Turkcell CodeNight 2026" width="100%" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="55%" valign="top">
+      <a href="https://github.com/Bekir-Caglar/BluChatKmp">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/projects/bluchat-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/projects/bluchat-light.svg" />
+          <img src="assets/projects/bluchat-dark.svg" alt="BluChat KMP — Android &amp; iOS" width="100%" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
 
 <sub>Yazar-Eser Testleri mağaza sayfası: <a href="https://play.google.com/store/apps/details?id=com.bekircaglar.yksmaster">Google Play ↗</a></sub>
 
