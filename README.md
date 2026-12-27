@@ -93,17 +93,25 @@ Uygulama geliştirmeden mağaza yayınına uzanan süreçlerde çalışıyorum. 
       <source media="(prefers-color-scheme: light)" srcset="assets/buttons/google-play-light.svg" />
       <img src="assets/buttons/google-play-dark.svg" alt="Google Play — Yazar-Eser Testleri" height="48" />
     </picture>
+  </a>&nbsp;
+  <a href="https://apps.apple.com/tr/app/yazar-eser-testi-ayt-edebiyat/id6758781739">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/buttons/app-store-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/buttons/app-store-light.svg" />
+      <img src="assets/buttons/app-store-dark.svg" alt="App Store — Yazar-Eser Testleri" height="48" />
+    </picture>
   </a>
 </p>
 
 ## Deneyim
 
-- **Turkcell · Backend Geliştirici Stajyeri · 2026**  
-  Java ve Spring Boot ile mikroservis geliştirme; PostgreSQL, Redis, Docker ve CI/CD süreçleri.
-- **VBT Yazılım · Yazılım Geliştirici Stajyeri · 2026**  
-  .NET ve Flutter ile platformlar arası modüller ve REST API entegrasyonları.
-- **Bordo.io · Android / KMP Geliştirici Stajyeri · 2024–2025, 15 ay**  
-  MonoChat için Android geliştirme; Android ve iOS arasında ortak iş/veri katmanları, Jetpack Compose ve reaktif veri akışları.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/experience-light.svg" />
+    <img src="assets/experience-dark.svg" alt="Deneyim Zaman Çizelgesi — Bordo.io, VBT Yazılım, Turkcell" width="100%" />
+  </picture>
+</p>
 
 ## Kullandığım teknolojiler
 
