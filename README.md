@@ -57,9 +57,9 @@ Uygulama geliştirmeden mağaza yayınına uzanan süreçlerde çalışıyorum. 
     <td rowspan="2" width="45%" valign="top">
       <a href="https://github.com/Bekir-Caglar/Yazar-Eser">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/projects/yazar-eser-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/projects/yazar-eser-light.svg" />
-          <img src="assets/projects/yazar-eser-dark.svg" alt="Yazar-Eser Testleri — 20.000+ İndirme, Android ve iOS" width="100%" />
+          <source media="(prefers-color-scheme: dark)" srcset="assets/projects/yazar-eser-dark.png" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/projects/yazar-eser-light.png" />
+          <img src="assets/projects/yazar-eser-dark.png" alt="Yazar-Eser Testleri — 20.000+ İndirme, Android ve iOS" width="100%" />
         </picture>
       </a>
     </td>
