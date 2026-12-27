@@ -1,19 +1,17 @@
 <p align="center">
-  <img src="assets/header-b-name.png" alt="Bekir Çağlar" width="840" />
-</p>
-
-<p align="center"><strong>Android Geliştirici</strong></p>
-<p align="center">Kotlin ile fikirlerden kullanıcıya ulaşan mobil uygulamalar.</p>
-
-<p align="center">
-  <a href="https://drive.google.com/file/d/1Ie4eGOr9V2ACNAsoMduK3pNUH_tZFwfn/view?usp=sharing"><img src="https://img.shields.io/badge/CV%27mi-G%C3%B6r%C3%BCnt%C3%BCle-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="CV'mi görüntüle" /></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
+    <img src="assets/header-dark.svg" alt="Bekir Çağlar — Android &amp; Kotlin Multiplatform Geliştirici" width="100%" />
+  </picture>
 </p>
 
 <p align="center">
-  <a href="mailto:bekircofficial@gmail.com"><img src="https://img.shields.io/badge/E--posta-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-posta" /></a>
-  <a href="https://www.linkedin.com/in/bekir-%C3%A7a%C4%9Flar-2a643b280/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://medium.com/@bekircofficial"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
-  <a href="https://www.hackerrank.com/profile/bekircofficial"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
+  <a href="https://drive.google.com/file/d/1Ie4eGOr9V2ACNAsoMduK3pNUH_tZFwfn/view?usp=sharing"><img src="https://img.shields.io/badge/CV%27mi%20G%C3%B6r%C3%BCnt%C3%BCle-1A73E8?style=for-the-badge&logo=googledrive&logoColor=white" alt="CV'mi görüntüle" /></a>
+  <a href="mailto:bekircofficial@gmail.com"><img src="https://img.shields.io/badge/E--posta-202124?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="E-posta" /></a>
+  <a href="https://www.linkedin.com/in/bekir-%C3%A7a%C4%9Flar-2a643b280/"><img src="https://img.shields.io/badge/LinkedIn-202124?style=for-the-badge&logo=linkedin&logoColor=8AB4F8" alt="LinkedIn" /></a>
+  <a href="https://medium.com/@bekircofficial"><img src="https://img.shields.io/badge/Medium-202124?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://www.hackerrank.com/profile/bekircofficial"><img src="https://img.shields.io/badge/HackerRank-202124?style=for-the-badge&logo=hackerrank&logoColor=81C995" alt="HackerRank" /></a>
 </p>
 
 ## Hakkımda
@@ -57,7 +55,7 @@ Uygulama geliştirmeden mağaza yayınına uzanan süreçlerde çalışıyorum. 
 
 <p align="left">
   <a href="https://github.com/stats-organization/github-stats-extended">
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Bekir-Caglar&amp;layout=compact&amp;locale=tr&amp;langs_count=8&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=52957e&amp;text_color=7d8590" alt="GitHub depolarımda en çok kullanılan programlama dilleri" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Bekir-Caglar&amp;layout=compact&amp;locale=tr&amp;langs_count=8&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=1A73E8&amp;text_color=7d8590" alt="GitHub depolarımda en çok kullanılan programlama dilleri" />
   </a>
 </p>
 

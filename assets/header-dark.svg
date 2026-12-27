@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 220" width="880" height="220" role="img" aria-label="Bekir Çağlar — Android &amp; KMP Geliştirici">
+  <defs>
+    <clipPath id="frame-clip-dark">
+      <rect x="1" y="1" width="878" height="218" rx="24" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame-clip-dark)">
+    <!-- Flat Material 3 Dark Surface -->
+    <rect x="0" y="0" width="880" height="220" fill="#13151A" />
+
+    <!-- Subtle Material 3 geometric background motif (flat, no gradients) -->
+    <circle cx="852" cy="24" r="76" fill="#1B1F27" />
+    <rect x="764" y="168" width="132" height="72" rx="36" fill="#181C24" />
+
+    <!-- Left column: Google / Material 3 Typography -->
+    <g transform="translate(44, 34)">
+      <!-- Material 3 Assist Chip -->
+      <rect x="0" y="0" width="192" height="28" rx="8" fill="#1C212B" stroke="#303642" stroke-width="1" />
+      <!-- Material Android icon (scaled 14x14) -->
+      <g transform="translate(11, 7) scale(0.583)">
+        <path fill="#81C995" d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85-.29-.15-.65-.06-.83.22l-1.88 3.24a11.463 11.463 0 0 0-8.94 0L5.65 5.67c-.19-.29-.55-.38-.84-.22-.3.16-.42.54-.26.85l1.84 3.18C3.25 11.2 1.15 14.37 1 18h22c-.15-3.63-2.25-6.8-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/>
+      </g>
+      <text x="32" y="18" fill="#E3E3E3" font-family="'Google Sans', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" letter-spacing="0.2">Android &amp; KMP Geliştirici</text>
+
+      <!-- Display Name -->
+      <text x="0" y="76" fill="#F1F3F4" font-family="'Google Sans', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.6">Bekir Çağlar</text>
+
+      <!-- Subtitle -->
+      <text x="0" y="106" fill="#9AA0A6" font-family="'Google Sans Text', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400">Kotlin ile fikirlerden kullanıcıya ulaşan mobil uygulamalar.</text>
+
+      <!-- Material 3 Tonal Filter Chips -->
+      <g transform="translate(0, 126)" font-family="'Google Sans Text', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">
+        <rect x="0" y="0" width="58" height="26" rx="8" fill="#1E2A3D" />
+        <text x="29" y="17" text-anchor="middle" fill="#A8C7FA">Kotlin</text>
+
+        <rect x="66" y="0" width="120" height="26" rx="8" fill="#1A2C22" />
+        <text x="126" y="17" text-anchor="middle" fill="#81C995">Jetpack Compose</text>
+
+        <rect x="194" y="0" width="50" height="26" rx="8" fill="#20232B" />
+        <text x="219" y="17" text-anchor="middle" fill="#C4C7C5">KMP</text>
+
+        <rect x="252" y="0" width="88" height="26" rx="8" fill="#20232B" />
+        <text x="296" y="17" text-anchor="middle" fill="#C4C7C5">Spring Boot</text>
+      </g>
+    </g>
+
+    <!-- Right column: Material 3 Modular Surface Grid -->
+    <g transform="translate(556, 30)">
+      <!-- Top-left tonal squircle: Android -->
+      <rect x="0" y="0" width="82" height="74" rx="20" fill="#1A2C22" />
+      <g transform="translate(27, 21) scale(1.16)">
+        <path fill="#81C995" d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85-.29-.15-.65-.06-.83.22l-1.88 3.24a11.463 11.463 0 0 0-8.94 0L5.65 5.67c-.19-.29-.55-.38-.84-.22-.3.16-.42.54-.26.85l1.84 3.18C3.25 11.2 1.15 14.37 1 18h22c-.15-3.63-2.25-6.8-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/>
+      </g>
+
+      <!-- Top-right tonal card: Code / Architecture -->
+      <rect x="92" y="0" width="188" height="74" rx="20" fill="#1B283D" />
+      <!-- Material Code icon -->
+      <g transform="translate(110, 25)">
+        <path fill="#8AB4F8" d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/>
+      </g>
+      <text x="144" y="34" fill="#E8F0FE" font-family="'Google Sans', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Mobile &amp; KMP</text>
+      <text x="144" y="52" fill="#A8C7FA" font-family="'Google Sans Text', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Android · iOS Shared</text>
+
+      <!-- Bottom wide Material 3 surface card: Devices & Backend -->
+      <rect x="0" y="84" width="280" height="76" rx="20" fill="#1C2029" stroke="#2D3340" stroke-width="1" />
+      <!-- Material Devices icon inside tonal circle -->
+      <circle cx="36" cy="122" r="18" fill="#252B37" />
+      <g transform="translate(26, 112) scale(0.833)">
+        <path fill="#C4C7C5" d="M4 6h18V4H4c-1.1 0-2 .9-2 2v11H0v3h14v-3H4V6zm19 2h-6c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h6c.55 0 1-.45 1-1V9c0-.55-.45-1-1-1zm-1 9h-4v-7h4v7z"/>
+      </g>
+      <text x="66" y="118" fill="#F1F3F4" font-family="'Google Sans', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Üretim Odaklı Mimari</text>
+      <text x="66" y="137" fill="#9AA0A6" font-family="'Google Sans Text', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Compose · MVVM · Microservices</text>
+    </g>
+  </g>
+
+  <!-- Crisp Material 3 outline -->
+  <rect x="1" y="1" width="878" height="218" rx="24" fill="none" stroke="#2C313C" stroke-width="1" />
+</svg>
