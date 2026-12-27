@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 48" width="184" height="48" role="img" aria-label="Google Play — Yazar-Eser · Android">
+  <rect x="0.5" y="0.5" width="183" height="47" rx="14" fill="#181C24" stroke="#2C313C" stroke-width="1" />
+  <rect x="8" y="8" width="32" height="32" rx="10" fill="#1A2C22" />
+  <g transform="translate(16, 16) scale(0.667)" fill="#81C995">
+    <path d="M3.609 1.814L13.792 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.33V3.144c0-.514.222-.996.609-1.33zm11.24 11.24l2.742 2.742-11.09 6.322 8.348-9.064zm3.74-2.132l2.192 1.25c.652.371.652 1.31 0 1.681l-2.192 1.25-3.035-2.09 3.035-2.091zM6.501 1.882l11.09 6.322-2.742 2.742-8.348-9.064z"/>
+  </g>
+  <text x="48" y="22" fill="#F1F3F4" font-family="'Google Sans', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Google Play</text>
+  <text x="48" y="36.5" fill="#9AA0A6" font-family="'Google Sans', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">Yazar-Eser · Android</text>
+  <g transform="translate(162, 18) scale(0.48)" fill="#9AA0A6">
+    <path d="M9 5v2h6.59L4 18.59 5.41 20 17 8.41V15h2V5H9z"/>
+  </g>
+</svg>

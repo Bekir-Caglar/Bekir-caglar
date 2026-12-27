@@ -86,7 +86,15 @@ Uygulama geliştirmeden mağaza yayınına uzanan süreçlerde çalışıyorum. 
   </tr>
 </table>
 
-<sub>Yazar-Eser Testleri mağaza sayfası: <a href="https://play.google.com/store/apps/details?id=com.bekircaglar.yksmaster">Google Play ↗</a></sub>
+<p align="left">
+  <a href="https://play.google.com/store/apps/details?id=com.bekircaglar.yksmaster">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/buttons/google-play-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/buttons/google-play-light.svg" />
+      <img src="assets/buttons/google-play-dark.svg" alt="Google Play — Yazar-Eser Testleri" height="48" />
+    </picture>
+  </a>
+</p>
 
 ## Deneyim
 
