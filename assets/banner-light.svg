@@ -5,8 +5,13 @@
     </clipPath>
   </defs>
 
-  <g>
-    <!-- Seamless transparent canvas matching GitHub background -->
+  <g clip-path="url(#frame-clip-light)">
+    <!-- Flat Material 3 Light Surface -->
+    <rect x="0" y="0" width="880" height="220" fill="#F8F9FA" />
+
+    <!-- Subtle Material 3 geometric background motif (flat, no gradients) -->
+    <circle cx="852" cy="24" r="76" fill="#EFF3F8" />
+    <rect x="764" y="168" width="132" height="72" rx="36" fill="#F1F3F4" />
 
     <!-- Left column: Google / Material 3 Typography -->
     <g transform="translate(44, 34)">
@@ -69,4 +74,6 @@
     </g>
   </g>
 
+  <!-- Crisp Material 3 outline -->
+  <rect x="1" y="1" width="878" height="218" rx="24" fill="none" stroke="#DADCE0" stroke-width="1" />
 </svg>
