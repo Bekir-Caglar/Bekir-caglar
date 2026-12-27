@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 152 36" width="152" height="36" role="img" aria-label="CV'mi Görüntüle">
+  <rect x="0.5" y="0.5" width="151" height="35" rx="18" fill="#1A73E8" />
+  <g transform="translate(14, 10) scale(0.667)" fill="#FFFFFF">
+    <path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/>
+  </g>
+  <text x="38" y="22.5" fill="#FFFFFF" font-family="'Google Sans', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="0.15">CV'mi Görüntüle</text>
+</svg>

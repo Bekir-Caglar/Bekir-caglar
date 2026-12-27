@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 104 36" width="104" height="36" role="img" aria-label="Medium">
+  <rect x="0.5" y="0.5" width="103" height="35" rx="18" fill="#1C212B" stroke="#303642" stroke-width="1" />
+  <g transform="translate(14, 10) scale(0.667)" fill="#E3E3E3">
+    <circle cx="6.5" cy="12" r="5"/><ellipse cx="15.5" cy="12" rx="2.6" ry="4.7"/><ellipse cx="20.4" cy="12" rx="1.1" ry="4.2"/>
+  </g>
+  <text x="38" y="22.5" fill="#E3E3E3" font-family="'Google Sans', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="0.15">Medium</text>
+</svg>

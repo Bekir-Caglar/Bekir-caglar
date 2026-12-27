@@ -7,11 +7,41 @@
 </p>
 
 <p align="center">
-  <a href="https://drive.google.com/file/d/1Ie4eGOr9V2ACNAsoMduK3pNUH_tZFwfn/view?usp=sharing"><img src="https://img.shields.io/badge/CV%27mi%20G%C3%B6r%C3%BCnt%C3%BCle-1A73E8?style=for-the-badge&logo=googledrive&logoColor=white" alt="CV'mi görüntüle" /></a>
-  <a href="mailto:bekircofficial@gmail.com"><img src="https://img.shields.io/badge/E--posta-202124?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="E-posta" /></a>
-  <a href="https://www.linkedin.com/in/bekir-%C3%A7a%C4%9Flar-2a643b280/"><img src="https://img.shields.io/badge/LinkedIn-202124?style=for-the-badge&logo=linkedin&logoColor=8AB4F8" alt="LinkedIn" /></a>
-  <a href="https://medium.com/@bekircofficial"><img src="https://img.shields.io/badge/Medium-202124?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
-  <a href="https://www.hackerrank.com/profile/bekircofficial"><img src="https://img.shields.io/badge/HackerRank-202124?style=for-the-badge&logo=hackerrank&logoColor=81C995" alt="HackerRank" /></a>
+  <a href="https://drive.google.com/file/d/1Ie4eGOr9V2ACNAsoMduK3pNUH_tZFwfn/view?usp=sharing">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/buttons/cv-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/buttons/cv-light.svg" />
+      <img src="assets/buttons/cv-dark.svg" alt="CV'mi görüntüle" height="36" />
+    </picture>
+  </a>&nbsp;
+  <a href="mailto:bekircofficial@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/buttons/email-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/buttons/email-light.svg" />
+      <img src="assets/buttons/email-dark.svg" alt="E-posta" height="36" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://www.linkedin.com/in/bekir-%C3%A7a%C4%9Flar-2a643b280/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/buttons/linkedin-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/buttons/linkedin-light.svg" />
+      <img src="assets/buttons/linkedin-dark.svg" alt="LinkedIn" height="36" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://medium.com/@bekircofficial">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/buttons/medium-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/buttons/medium-light.svg" />
+      <img src="assets/buttons/medium-dark.svg" alt="Medium" height="36" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://www.hackerrank.com/profile/bekircofficial">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/buttons/hackerrank-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/buttons/hackerrank-light.svg" />
+      <img src="assets/buttons/hackerrank-dark.svg" alt="HackerRank" height="36" />
+    </picture>
+  </a>
 </p>
 
 ## Hakkımda
